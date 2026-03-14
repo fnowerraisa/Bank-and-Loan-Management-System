@@ -1,0 +1,32 @@
+E:\OOP2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\OOP2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\OOP2\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Login.resources
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+E:\OOP2\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Dashboard.resources
+E:\C# Project\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\C# Project\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\C# Project\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Login.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.ForgotPassword.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CustomerOverView.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.EmployeeOverView.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Account_info.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.AdminPanel.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.AccountInfo.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.LoanInfo.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Loan_Officer.resources
+E:\C# Project\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.AccountManager.resources
